@@ -2,7 +2,7 @@
 
 I build AI developer tooling, local agent infrastructure, and OpenAI-compatible workflow bridges.
 
-- Upstream contributor to [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI), including merged translator work for Gemini tool passthrough.
+- Upstream contributor to [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI), including [merged translator work](https://github.com/router-for-me/CLIProxyAPI/pull/1317) for Gemini tool passthrough.
 - Direct technical participant in [openai/codex](https://github.com/openai/codex) issue triage with a test-covered TUI patch proposal.
 - Maintainer of local AI systems experiments across Go, Python, Swift, and TypeScript.
 
